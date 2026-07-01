@@ -1,0 +1,6 @@
+Flask
+flask-cors
+requests
+urllib3
+gunicorn
+pyngrok
